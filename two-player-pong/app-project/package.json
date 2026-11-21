@@ -1,0 +1,29 @@
+{
+  "name": "paddleduel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paddle Duel \u2013 local two-player paddle game (Capacitor app)",
+  "scripts": {
+    "add:android": "cap add android",
+    "add:ios": "cap add ios",
+    "patch": "node scripts/patch-native.mjs",
+    "icons": "capacitor-assets generate --iconBackgroundColor \"#0b0f14\" --iconBackgroundColorDark \"#0b0f14\" --splashBackgroundColor \"#0b0f14\" --splashBackgroundColorDark \"#0b0f14\"",
+    "sync": "cap sync",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.5.0",
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/ios": "^8.5.0",
+    "@capacitor/haptics": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/assets": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
